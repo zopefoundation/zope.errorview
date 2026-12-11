@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "077ba6c0"
 
 [python]
 with-pypy = true
@@ -28,3 +28,6 @@ ignore-bad-ideas = [
     "src/zope/errorview/i18n/locales/en/LC_MESSAGES/zope.errorview.mo",
     "src/zope/errorview/i18n/locales/nl/LC_MESSAGES/zope.errorview.mo",
     ]
+
+[pypi]
+trusted-publishing = true
